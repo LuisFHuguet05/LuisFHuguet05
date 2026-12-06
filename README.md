@@ -1,16 +1,14 @@
-## Hi there 👋
+# ¡Hola! Soy Luis Francisco Huguet 👋
 
-<!--
-**LuisFHuguet05/LuisFHuguet05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudio 1.º de **Desarrollo de Aplicaciones Multiplataforma** (DAM). Me interesa el mundo del desarrollo de software, la **ciberseguridad** y los **videojuegos**, áreas en las que busco seguir formándome para entender tanto cómo se construyen las aplicaciones y sistemas desde cero como la forma de protegerlos y optimizar su rendimiento.
 
-Here are some ideas to get you started:
+## Qué estoy aprendiendo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java y programación orientada a objetos
+- Bases de datos y SQL (MySQL)
+- HTML, CSS y desarrollo web
+- Linux, virtualización y control de versiones con Git
+
+## Mi portfolio
+
+👉 [Visita mi portfolio](https://luisfhuguet05.github.io/portfolio/)
